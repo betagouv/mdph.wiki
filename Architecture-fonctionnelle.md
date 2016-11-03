@@ -1,4 +1,5 @@
 # Espace d'accueil d'une MDPH
+Permet de personnaliser la page d'accueil pour afficher la position géographique de la MDPH, ses horaires d'ouvertures et adresse de contact.
 
 # Compte utilisateur
 Un compte utilisateur est associé à une adresse email. Ce compte sert à identifier une personne physique lors de ses différentes visites sur le site.
