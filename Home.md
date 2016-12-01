@@ -1,2 +1,1 @@
-[Architecture fonctionnelle](https://github.com/sgmap/mdph/wiki/Architecture-fonctionnelle)
-
+Tout ce qu'il vous faut pour administrer MDPH en ligne chez vous !
