@@ -1,1 +1,0 @@
-C'est une base NoSQL. On fait le backup comme cela.
