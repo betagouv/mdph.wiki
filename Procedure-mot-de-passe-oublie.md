@@ -1,5 +1,3 @@
-# Procédure mot de passe oublié
-
 ## 1. Cliquer sur "Mot de passe oublié"
 <img width="70%" src="http://i.imgur.com/luaGFUo.png" alt="Mot de passe oublié"/>
 
